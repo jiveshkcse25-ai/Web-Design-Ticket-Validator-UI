@@ -1,0 +1,100 @@
+body {
+  background-color: #0B0E14;
+}
+
+.notch {
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  background: #0B0E14;
+  border-radius: 50%;
+}
+
+.stub {
+  position: relative;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #252B38;
+  border-radius: 4px;
+}
+
+.stamp {
+  transform: rotate(-8deg);
+}
+
+@keyframes stampIn {
+  0% {
+    transform: rotate(-8deg) scale(2.2);
+    opacity: 0;
+  }
+
+  60% {
+    opacity: 1;
+  }
+
+  100% {
+    transform: rotate(-8deg) scale(1);
+    opacity: 1;
+  }
+}
+
+.stamp-anim {
+  animation: stampIn 0.35s cubic-bezier(.2,.8,.3,1.2);
+}
+
+@keyframes flashRow {
+  0% {
+    background-color: rgba(55,184,137,0.18);
+  }
+
+  100% {
+    background-color: transparent;
+  }
+}
+
+.row-flash {
+  animation: flashRow 1.2s ease-out;
+}
+
+/* QR Scanner */
+
+#qr-reader {
+  border: none !important;
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+#qr-reader__scan_region {
+  background: #0B0E14;
+}
+
+#qr-reader__dashboard {
+  background: #141822;
+  color: #7C8497;
+  padding: 1rem !important;
+}
+
+#qr-reader button {
+  background: #37B889;
+  color: #0B0E14;
+  font-weight: bold;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: opacity 0.2s;
+  border: none;
+  margin-top: 0.5rem;
+}
+
+#qr-reader button:hover {
+  opacity: 0.9;
+}
+
+#qr-reader a {
+  color: #A78BFA;
+}
